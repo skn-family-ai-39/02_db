@@ -162,7 +162,7 @@ select * from tbl_menu  limit 0, 5;  -- 앞에 5행만 조회
 
 -- limit offset, n:   offset 만큼 행을 건너뛰고 n 만큼 조회
 select * from tbl_menu limit 0, 5;
-select * from tbl_menu limit 0, 10;  -- 6~15행 조회
+select * from tbl_menu limit 5, 10;  -- 6~15행 조회
 select * from tbl_menu limit 20, 10; -- 21행만 조회
 -- 초과된 나머지는 무시
 

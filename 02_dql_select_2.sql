@@ -1,3 +1,5 @@
+/* 02_dql_select_2.sql
+
 select 컬럼명 (5)  -- 필수
 from 테이블 (1)  -- 필수
 where 조건절(필터링) (2)
@@ -7,19 +9,15 @@ order by 정렬기준 (6)
 limit 행수제한 (7)
 # ======================================================
 
-/*
-# ======================================================
 # order by 절
 # - 조회 결과(ResultSet)의 정렬 순서를 지정하는 구문
 # - 특정 컬럼을 기준으로 삼아서 오름차순(ASC), 내림차순(DESC) 지정
 # - 기준으로 삼은 컬럼이 여러 개 존재하면 그룹화된 정렬이 수행된다.
 */
 
-
 -- 메뉴 테이블에서 메뉴명, 메뉴 가격을 
 -- 메뉴 가격 오름차순으로 조회
-
-select menu_name, menu_price  
+select menu_name, menu_price
 from tbl_menu
 order by menu_price asc;
 
@@ -61,3 +59,20 @@ from tbl_menu
 order by 
   category_code asc,
   menu_price desc;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
